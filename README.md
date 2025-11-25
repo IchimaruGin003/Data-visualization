@@ -28,4 +28,4 @@ This Streamlit dashboard provides an interactive exploration of the relationship
 ## 👥 Authors
 
 - **Chengyin Zhao** - chengyin.zhao@efrei.net
-- EFREI Paris & WUT Data Stories Project 2025
+- EFREI Paris & WUT Data Visualization Project 2025
